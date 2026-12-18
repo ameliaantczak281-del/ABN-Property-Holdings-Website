@@ -4,7 +4,6 @@ const buildings = [
     "name": "Third Avenue Townhomes",
     "facts": "20 units, 1 & 2 bedroom units, 500-1000 SF Rents starting at: $2300",
     "desc": "Located in the Hillcrest neighborhood, a short walk to Mercy Hospital and VA Hospital. Walking to restaurants, bars and grocery stores.",
-    "tour": "https://my.matterport.com/show/?brand=0&m=7StXFKYbort",
     "photos": [
       47,
       48,
@@ -24,7 +23,7 @@ const buildings = [
       62
     ],
     "address": "4120 3rd Avenue, San Diego, CA 92103",
-    "cover": 11,
+    "cover": 58,
     "city": "San Diego"
   },
   {
@@ -32,7 +31,6 @@ const buildings = [
     "name": "Santa Fe Villas",
     "facts": "55+ 38 units, 1 & 2 bedroom units, 600-900 SF Rents starting at: $1995",
     "desc": "Located in the Hillcrest neighborhood, beautiful canyon views. A short walk to Mercy Hospital and VA Hospital. Walking to shopping and grocery stores.",
-    "tour": "https://my.matterport.com/show/?brand=0&m=Ri45bwQRDYm",
     "photos": [
       73,
       74,
@@ -55,7 +53,7 @@ const buildings = [
       91
     ],
     "address": "3912 Albatross Street, San Diego, CA 92103",
-    "cover": 12,
+    "cover": 73,
     "city": "San Diego"
   },
   {
@@ -63,7 +61,6 @@ const buildings = [
     "name": "Parkview Robinson",
     "facts": "35 units, 1 & 2 bedroom units, 500-800 SF Rents starting at: $1995",
     "desc": "Located in the Hillcrest neighborhood, a short walk to Trader Joe’s, Ralph’s and shopping. Close to Mercy Hospital and VA Hospital.",
-    "tour": "",
     "photos": [
       34,
       35,
@@ -80,7 +77,7 @@ const buildings = [
       46
     ],
     "address": "1220 Robinson Avenue, San Diego, CA 92103",
-    "cover": 13,
+    "cover": 36,
     "city": "San Diego"
   },
   {
@@ -88,7 +85,6 @@ const buildings = [
     "name": "4343 & 4351 36th Street",
     "facts": "17 units, 1 & 2 bedroom units, 600-900 SF Rents starting at: $1750",
     "desc": "Located in the popular North Park neighborhood. Short walk to shopping, bars and restaurants.",
-    "tour": "",
     "photos": [
       0,
       1,
@@ -102,7 +98,7 @@ const buildings = [
       9
     ],
     "address": "San Diego, CA 92104",
-    "cover": 14,
+    "cover": 1,
     "city": "San Diego"
   },
   {
@@ -110,7 +106,6 @@ const buildings = [
     "name": "Kalmia Courtyards",
     "facts": "62+ 28 units, 1 & 2 bedroom units, 600-900 SF Rents starting at: $1450",
     "desc": "Located in Fallbrook, a short walk to Main Street shopping, coffee shops and library.",
-    "tour": "https://my.matterport.com/show/?brand=0&m=eeLf77YdxMW",
     "photos": [
       17,
       18,
@@ -131,7 +126,7 @@ const buildings = [
       33
     ],
     "address": "234 W Kalmia Street, Fallbrook, CA 92028",
-    "cover": 15,
+    "cover": 17,
     "city": "Fallbrook"
   },
   {
@@ -139,7 +134,6 @@ const buildings = [
     "name": "De Luz Apartments",
     "facts": "55+ 26 units, 1 bedroom units, 600 SF Rents starting at: $1450",
     "desc": "Located in Fallbrook neighborhood, close to Main Street and shopping, coffee shops and library.",
-    "tour": "",
     "photos": [
       63,
       64,
@@ -153,7 +147,7 @@ const buildings = [
       72
     ],
     "address": "420 N Pico Street, Fallbrook CA 92028",
-    "cover": 16,
+    "cover": 65,
     "city": "Fallbrook"
   }
 ];
