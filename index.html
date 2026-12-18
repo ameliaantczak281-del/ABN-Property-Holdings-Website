@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ABN Property | San Diego</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="buildings.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content" onclick="event.preventDefault(); document.querySelector('main').focus()">Skip to content</a>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home"><img src="images/92.webp" alt="ABN Property home"></a>
+      <a href="#buildings">Our Buildings</a>
+      <a href="#about">About Us</a>
+      <a href="#apply">Application</a>
+      <a href="#contact">Contact Us</a>
+      <a class="button" href="https://abnproperty.appfolio.com/connect">Pay Rent</a>
+    </nav>
+  </header>
+  <main id="content" tabindex="-1"></main>
+  <template id="home">
+    <div class="intro">
+      <div class="wrap pair">
+        <div>
+          <strong class="label">ABN Property · San Diego County</strong>
+          <h1>We provide safe, affordable housing for people in <em>San Diego.</em></h1>
+          <div class="actions">
+            <a class="button" href="#buildings">Find a building</a>
+            <a href="#apply">How to apply</a>
+          </div>
+        </div>
+        <img class="arch" src="images/10.webp" alt="Palm trees against a clear blue sky">
+      </div>
+    </div>
+    <section id="buildings" class="wrap" tabindex="-1">
+      <h2>Our buildings</h2>
+      <div class="actions" id="filters" role="group" aria-label="Filter buildings"></div>
+      <p id="status" role="status"></p>
+      <div id="list"></div>
+    </section>
+  </template>
+  <footer>
+    <div class="wrap actions">
+      <div>ABN Property Holding, LP<br>9051 Mira Mesa Blvd. #26202<br>San Diego, CA 92196</div>
+      <a href="#buildings">Our Buildings</a>
+      <a href="#about">About Us</a>
+      <a href="#apply">Application</a>
+      <a href="#contact">Contact Us</a>
+      <a href="https://billerandpaysolutions.firstrepublic.com/ebpp/ABNProperty/">Pay Rent</a>
+    </div>
+  </footer>
+  <dialog aria-label="Building photos">
+    <div class="actions"><span id="count" aria-live="polite"></span><button id="close">Close</button></div>
+    <img id="large" alt="">
+    <div class="actions"><button id="prev">Previous</button><button id="next">Next</button></div>
+  </dialog>
+</body>
+</html>
